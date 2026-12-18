@@ -1,0 +1,20 @@
+create database companydb;
+SELECT * FROM companydb_employees;
+SELECT Emp_Name, Department, Salary FROM companydb_employees;
+SELECT * FROM companydb_employees where Salary > 3000;
+SELECT * FROM companydb_employees where Department in ("IT");
+SELECT * FROM companydb_employees where Age < 25;
+SELECT * FROM companydb_employees where Department in ("IT") and Salary > 40000;
+SELECT * FROM companydb_employees where Department in ("HR") or Department in ("Finance");
+SELECT * FROM companydb_employees where City in ("Delhi") and Age > 25;
+SELECT * FROM companydb_employees where Department not in ("IT");
+SELECT * FROM companydb_employees where Salary < 25000 or Salary > 60000;
+SELECT * FROM companydb_employees where Department in ("IT","HR","Sales");
+SELECT * FROM companydb_employees where City in ("Delhi","Mohali","Chandigarh");
+SELECT * FROM companydb_employees where Department not in ("HR","Finance");
+SELECT * FROM companydb_employees where Emp_Name like "A%";
+SELECT * FROM companydb_employees where Emp_Name like "%a";
+SELECT * FROM companydb_employees where Emp_Name like "%n%";
+SELECT * FROM companydb_employees where Salary between 30000 and 60000;
+SELECT * FROM companydb_employees where Age between 22 and 30;
+
